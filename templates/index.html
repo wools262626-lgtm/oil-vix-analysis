@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Oil vs VIX Analysis</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 40px;
+        }
+        h2 {
+            color: #333;
+        }
+        .box {
+            background-color: #f4f4f4;
+            padding: 15px;
+            margin-bottom: 20px;
+            width: 400px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Oil Price Impact on VIX</h2>
+
+<div class="box">
+    <p><strong>Last Updated:</strong> {{ data.last_updated }}</p>
+    <p><strong>Correlation:</strong> {{ data.correlation }}</p>
+    <p><strong>Coefficient:</strong> {{ data.coefficient }}</p>
+    <p><strong>Intercept:</strong> {{ data.intercept }}</p>
+    <p><strong>R²:</strong> {{ data.r2 }}</p>
+</div>
+
+<h3>Scatter Plot with Regression Line</h3>
+<img src="{{ url_for('static', filename='plot.png') }}" width="600">
+
+</body>
+</html>
